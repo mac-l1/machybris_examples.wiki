@@ -1,1 +1,1 @@
-Welcome to the machybris_examples wiki!
+Welcome to the **machybris_examples** wiki!
